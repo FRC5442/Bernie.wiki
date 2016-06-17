@@ -2,5 +2,5 @@
 **Code Named - Bernie**
 
 **Pages**
-* [Master Branch](www.google.com)
-* [Learning Branch](github.com/FRC5442/Bernie/wiki/Learning-Branch)
+* [Master Branch]()
+* [Learning Branch](Learning-Branch)
