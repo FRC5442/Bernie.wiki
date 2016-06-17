@@ -26,9 +26,3 @@ Need Finished
 
 Finished
 * [AutoPort](https://github.com/FRC5442/Bernie/blob/3d9ecc0e3a4e6b050f56fba3d60495bbe9d99deb/src/org/usfirst/frc0/MyRobot/commands/AutoPort.java)
-
-
-
-_Pages_
-* [Home](Home)
-* [Master Branch](Master-Branch)
