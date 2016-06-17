@@ -2,5 +2,5 @@
 **Code Named - Bernie**
 
 **Pages**
-* [Master Branch]()
+* [Master Branch](Master-Branch)
 * [Learning Branch](Learning-Branch)
