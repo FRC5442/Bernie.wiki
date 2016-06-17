@@ -1,3 +1,7 @@
+**Pages**
+* [Home](Home)
+* [Master Branch](Master-Branch)
+
 **Learning Branch**  
 This branch is for revising the code to Command Based code, as said in the [WPILIB Wiki](https://wpilib.screenstepslive.com/s/4485/m/13809/c/88893)
 
