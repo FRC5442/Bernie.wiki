@@ -3,4 +3,4 @@
 
 **Pages**
 * [Master Branch](www.google.com)
-* [Learning Branch](www.google.com)
+* [Learning Branch](github.com/FRC5442/Bernie/wiki/Learning-Branch)
